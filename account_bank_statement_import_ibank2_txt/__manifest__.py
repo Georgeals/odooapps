@@ -2,7 +2,7 @@
 # License OPL-1
 
 {
-    'name': 'Import iBank2 Statements',
+    'name': 'Bank Statement Import iBank2',
     'category': 'Accounting',
     'version': '11.0.1.0.1',
     'author': 'ArtLine',
