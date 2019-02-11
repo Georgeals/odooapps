@@ -2,7 +2,7 @@
 # License OPL-1
 
 {
-    'name': 'Import bank statements iBank2 format',
+    'name': 'Import iBank2 Statements',
     'category': 'Accounting',
     'version': '11.0.1.0.1',
     'author': 'ArtLine',
@@ -12,6 +12,12 @@
     ],
     'data': [
         'wizards/account_bank_statement_import_ibank2_view.xml',
+    ],
+    "images": [
+        'static/description/banner.png'
+    ],
+    "contributors": [
+        "ArtLine <george@artlinespb.ru>",
     ],
     'installable': True,
     'license': 'OPL-1',
