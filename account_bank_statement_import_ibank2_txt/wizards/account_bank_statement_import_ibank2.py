@@ -56,15 +56,17 @@ class AccountBankStatementImport(models.TransientModel):
                 elif line[0] == 'DOC_NUM':
                         vals_line['ref'] = "п.п. № " + line[1]
                 elif line[0] == 'IN_REST':
-                        balance_start = line[1]
+                        balance_start = float(line[1])
                 elif line[0] == 'OUT_REST':	
-                        balance_stop = line[1]
+                        balance_stop = float(line[1])
                 elif line[0] == 'OPER_DETAILS':
                         vals_line['name'] = line[1]
                 elif line[0] == 'CORR_NAME':
                         vals_line['partner_name'] = line[1]
                 elif line[0] == 'CORR_ACCOUNT':
                         vals_line['account_number'] = line[1]
+                elif line[0] == 'OPER_ID':
+                        vals_line['unique_import_id'] = line[1]
                 elif line[0] == '$OPERATION_END':
                         transactions.append(vals_line)
                         vals_line = {}
