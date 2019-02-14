@@ -72,8 +72,9 @@ class AccountBankStatementImport(models.TransientModel):
                         vals_line = {}
                 else:
                         pass
-
+        name='to '+str(date_end)
         all_data = {
+                'name': name,
                 'balance_start': balance_start,
                 'date': date_start,
                 'balance_end_real': balance_stop,
