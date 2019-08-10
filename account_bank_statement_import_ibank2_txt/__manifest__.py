@@ -22,6 +22,6 @@
     'installable': True,
     'license': 'OPL-1',
     'support': 'george@artlinespb.ru',
-    'price': 79.99,
+    'price': 19.99,
     'currency': 'EUR',
 }
