@@ -6,7 +6,7 @@
         <field name="inherit_id" ref="account_bank_statement_import.account_bank_statement_import_view"/>
         <field name="arch" type="xml">
             <xpath expr="//ul[@id='statement_format']" position="inside">
-                <li>1C</li>
+                <li>1C(kl_to_1c.txt)</li>
             </xpath>
         </field>
     </record>
