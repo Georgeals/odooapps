@@ -67,10 +67,8 @@ class AccountBankStatementImport(models.TransientModel):
                     pass
             data[-1][i]=dictran
         
-        # import pdb; pdb.set_trace()
-        account_number=data[0]['РасчСчет'.decode('utf-8')]
+         account_number=data[0]['РасчСчет'.decode('utf-8')]
         #bank statements data: list of dict containing (optional items marked by o) :
-        import pdb; pdb.set_trace()
         date_start = dateutil.parser.parse(data[0]['ДатаНачала'.decode('utf-8')], dayfirst=True).date() 
         #'date': date (e.g: 2013-06-26)
         balance_start = float(data[0]['НачальныйОстаток'.decode('utf-8')])#-o 'balance_start': float (e.g: 8368.56)
