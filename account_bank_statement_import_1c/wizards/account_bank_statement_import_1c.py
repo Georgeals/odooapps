@@ -67,7 +67,7 @@ class AccountBankStatementImport(models.TransientModel):
                     pass
             data[-1][i]=dictran
         
-         account_number=data[0]['РасчСчет'.decode('utf-8')]
+        account_number=data[0]['РасчСчет'.decode('utf-8')]
         #bank statements data: list of dict containing (optional items marked by o) :
         date_start = dateutil.parser.parse(data[0]['ДатаНачала'.decode('utf-8')], dayfirst=True).date() 
         #'date': date (e.g: 2013-06-26)
