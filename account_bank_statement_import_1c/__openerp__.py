@@ -26,6 +26,8 @@
     ],
     'auto_install': False,
     'installable': True
+    'license': ' LGPL',
+    'support': 'george@artlinespb.ru',
     'price': 39.99,
     'currency': 'EUR',
 }
