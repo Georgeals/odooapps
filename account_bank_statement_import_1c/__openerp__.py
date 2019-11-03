@@ -24,7 +24,8 @@
     "contributors": [
         "ArtLine <george@artlinespb.ru>",
     ],
-    'installable': True,
+    'auto_install': False,
+    'installable': True
     'license': 'OPL-1',
     'support': 'george@artlinespb.ru',
     'price': 39.99,
