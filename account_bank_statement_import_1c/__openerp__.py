@@ -31,5 +31,3 @@
     'price': 39.99,
     'currency': 'EUR',
 }
-    
-}
