@@ -26,7 +26,7 @@
     ],
     'auto_install': False,
     'installable': True
-    'license': ' AGPL',
+    'license': ' AGPLv3',
     'support': 'george@artlinespb.ru',
     'price': 39.99,
     'currency': 'EUR',
