@@ -15,7 +15,9 @@
     'description': """
         Input company details by INN from dadata.ru
         
-        To use: input api key dadata.ru on the page: Accounting > Configuration > Settings
+        Usage:
+        
+        To use input api key dadata.ru on the page: Accounting > Configuration > Settings
     """,
     'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
