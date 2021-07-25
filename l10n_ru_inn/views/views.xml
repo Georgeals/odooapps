@@ -1,0 +1,36 @@
+<odoo>
+  <data>
+    <!-- improved idea categories list -->
+    <record id="res_partner_inn" model="ir.ui.view">
+        <field name="name">res.partner.inn</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <!-- find field description and add the field idea_ids after it -->
+            <!-- <field name="email" position="after"> -->
+            <xpath expr="//field[@name='lang']" position="after">
+              <button name="button_input_inn"
+                        string="Input by INN"
+                        type="object"                        
+                        icon="fa-pencil"
+                        attrs="{'invisible': [('is_company','=', False)]}"
+                />
+            </xpath>  
+            <!-- </field> -->
+        </field>
+    </record>
+    <record id="config_settings_dadata_ru" model="ir.ui.view">
+        <field name="name">api key dadata.ru</field>
+        <field name="model">account.config.settings</field>
+        <field name="inherit_id" ref="account.view_account_config_settings"/>
+        <field name="arch" type="xml">
+            <!-- find field description and add the field idea_ids after it -->
+            <!-- <field name="module_account_tax_cash_basis" position="after"> -->
+            <xpath expr="/form/group[@name='accounting']/div[@groups]" position="after">
+                <field name="api_key_dadataru" string="Api key dadata.ru"/>
+            </xpath>    
+            <!-- </field> -->
+        </field>
+    </record>
+  </data>
+</odoo>
