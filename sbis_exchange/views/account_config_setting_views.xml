@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="config_settings_sbis" model="ir.ui.view">
+        <field name="name">sbis</field>
+        <field name="model">account.config.settings</field>
+        <field name="inherit_id" ref="account.view_account_config_settings"/>
+        <field name="arch" type="xml">
+            <xpath expr='//field[@name="tax_calculation_rounding_method"]' position="after">
+                <group string="SBIS">
+                <field name="sbis_login"/>
+                <field name="sbis_password" password="True"/>
+                <field name="sbis_number_account"/>
+                <div><a href="https://sbis.ru/help/integration/api/sequence/right" target="blank">Подробности настройки прав
+                    доступа в личном кабинете sbis.ru
+                </a></div>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="invoice_form_inherit_sbis" model="ir.ui.view">
+        <field name="name">account.invoice.form.sbis</field>
+        <field name="model">account.invoice</field>
+        <field name="inherit_id" ref="account.invoice_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="/form/sheet/label[1]" position="before">
+                <div class="oe_button_box" name="button_box">
+                    <button type="object" class="oe_stat_button" id="invoice_sbis" icon="fa-cloud-upload"
+                            name="upload_document_to_sbis"
+                            attrs="{'invisible': ['|', ('sbis_guid', '!=', False), ('state', '=', 'draft')]}">
+                        <div class="o_form_field o_stat_info">
+                            <span class="o_stat_value">
+                                SBIS
+                            </span>
+                            <span class="o_stat_text">Send</span>
+                        </div>
+                    </button>
+                    <button type="object" class="oe_stat_button" id="open_sbis_url" icon="fa-cloud-download"
+                            name="update_state_sbis" attrs="{'invisible': [('sbis_url', '=', False)]}">
+                        <div class="o_form_field o_stat_info">
+                            <span class="o_stat_value">
+                                SBIS
+                            </span>
+                            <span class="o_stat_text">Update state</span>
+                        </div>
+                    </button>
+                    <!--                    open_sbis_url-->
+                    <button type="object" class="oe_stat_button" id="open_sbis_url" icon="fa-external-link"
+                            name="open_sbis_url" attrs="{'invisible': [('sbis_url', '=', False)]}">
+                        <div class="o_form_field o_stat_info">
+                            <span class="o_stat_value">
+                                SBIS
+                            </span>
+                            <span class="o_stat_text">Open</span>
+                        </div>
+                    </button>
+                </div>
+            </xpath>
+            <xpath expr='//page[@name="other_info"]' position="after">
+                <page string="EDI Documents" groups="account.group_account_user">
+                    <group>
+                        <field name="sbis_url" widget="url"/>
+                        <field name="sbis_state"/>
+                        <field name="sbis_guid" invisible="True"/>
+                    </group>
+                    <field name="edi_document_ids" nolabel="1" widget="one2many_list" mode="tree" readonly="True">
+                        <tree string="EDI Documents" edit="false" readonly="1" create="false">
+                            <field name="name"/>
+                            <!-- <field name="state"/>-->
+                            <!-- field name="error"/>-->
+                        </tree>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+    <act_window
+            id="act_sbis"
+            name="SBIS exchange"
+            res_model="account.invoice.sbis"
+            src_model="account.invoice"
+            target="new"
+            view_mode="form"
+            view_type="form"
+            multi="True"/>
+</odoo>
