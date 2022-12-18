@@ -4,7 +4,7 @@
     'summary': """
         Sbis exchange""",
     # 'description': < auto-loaded from README file
-    'author': "George Yanguzov",
+    'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
     'website': "https://artlinespb.ru/",
     'category': 'Uncategorized',
