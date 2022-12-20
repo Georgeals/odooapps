@@ -6,7 +6,7 @@
     # 'description': < auto-loaded from README file
     'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
-    'website': "https://artlinespb.ru/",
+    'website': "https://artlinespb.ru/modul-odoo-integraciya-sbis/",
     'category': 'Uncategorized',
     'version': '10.0.1.1',
     'depends': ['base', 'account', 'l10n_ru_doc', 'l10n_ru_utd'],
