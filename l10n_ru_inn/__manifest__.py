@@ -8,22 +8,15 @@
 #
 ##############################################################################
 {
-    'name': "l10n_ru_inn",
+    'name': "Autocomplete Russian company details",
     'summary': """
-        Input company details by INN from dadata.ru""",
-
-    'description': """
-        Input company details by INN from dadata.ru
-        
-        Usage:
-        
-        To use input api key dadata.ru on the page: Accounting > Configuration > Settings
-    """,
+        Autofill company details by INN from dadata.ru""",
+    # 'description': """ """,
     'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
     'website': "https://artlinespb.ru/",
     'category': 'Uncategorized',
-    'version': '0.1',
+    'version': '10.0.1.0',
     'depends': ['base', 'l10n_ru_doc'],
     'data': [
         'views/views.xml',
