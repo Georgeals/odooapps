@@ -19,9 +19,12 @@
     "version": "17.0.1.0",
     "depends": [
         "base",
+        "account",
+        "sale_management",
     ],
     "data": [
-        "views/views.xml",
+        "views/res_config_view.xml",
+        "views/res_partner_view.xml",
     ],
     "license": "OPL-1",
     "support": "george@artlinespb.ru",

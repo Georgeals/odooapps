@@ -30,7 +30,7 @@ class Partner(models.Model):
     # instructors
     def button_input_inn(self):
         for rec in self:
-            akdd = self.env.user.company_id.api_key_dadata_ru
+            akdd = self.env.user.company_id.dadata_api_key
             if not akdd:
                 raise UserError(
                     (

@@ -1,0 +1,20 @@
+<odoo>
+  <data>
+    <record id="config_settings_dadata_ru" model="ir.ui.view">
+        <field name="name">api key dadata.ru</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='quick_edit_mode']"
+                   position="after">
+                <block title="Dadata.ru" name="dadata_settings_container">
+                    <setting>
+                        <field name="dadata_api_key"
+                               string="Api key dadata.ru" readonly="0"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+  </data>
+</odoo>
