@@ -59,7 +59,7 @@ If an error occurs on the dadata.ru side or company not found, then it will be d
 Authors
 ~~~~~~~
 
-* ArtLineStudio LTD <http://artlinespb.ru>
+* ArtLineStudio LTD <http://artline-erp.ru>
 
 Contributors
 ~~~~~~~~~~~~

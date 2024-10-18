@@ -2,8 +2,8 @@
 ##############################################################################
 #
 #    ArtLineStudio Ltd.
-#    Copyright (C) 2020-TODAY ArtLineStudio(<https://artlinespb.ru/>).
-#    Author: George Yanguzov(<george@artlinespb.ru>)
+#    Copyright (C) 2020-TODAY ArtLineStudio(<https://artline-erp.ru/>).
+#    Author: George Yanguzov(<info@artline-erp.ru>)
 #    License OPL-1
 #
 ##############################################################################
@@ -14,7 +14,7 @@
     # 'description': """ """,
     'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
-    'website': "https://artlinespb.ru/",
+    'website': "https://artline-erp.ru/",
     'category': 'Uncategorized',
     'version': '10.0.1.0',
     'depends': ['base', 'l10n_ru_doc'],
@@ -22,7 +22,7 @@
         'views/views.xml',
     ],
     'license': 'OPL-1',
-    'support': 'george@artlinespb.ru',
+    'support': 'info@artline-erp.ru',
     'price': 100.00,
     'currency': 'EUR',
 }

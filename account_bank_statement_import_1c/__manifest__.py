@@ -1,11 +1,11 @@
-# Copyright ArtLine Ltd <http://artlinespb.ru>, 2019
+# Copyright ArtLine Ltd <http://artline-erp.ru>, 2019
 # License OPL-1  
 {
     'name': 'Bank Statement Import 1C',
     'category': 'Accounting',
     'version': '10.0.1.3',
     'author': 'ArtLine',
-    'website': 'https://artlinespb.ru',
+    'website': 'https://artline-erp.ru',
     'depends': [
         'account_bank_statement_import',
     ],
@@ -19,11 +19,11 @@
         'static/description/banner.png'
     ],
     "contributors": [
-        "ArtLine <george@artlinespb.ru>",
+        "ArtLine <info@artline-erp.ru>",
     ],
     'installable': True,
     'license': 'OPL-1',
-    'support': 'george@artlinespb.ru',
+    'support': 'info@artline-erp.ru',
     'price': 39.99,
     'currency': 'EUR',
 }

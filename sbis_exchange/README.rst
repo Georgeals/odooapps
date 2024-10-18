@@ -135,7 +135,7 @@ If an error occurs on the Sbis.ru side, it will be displayed in the modal window
 Authors
 ~~~~~~~
 
-* ArtLineStudio LTD <http://artlinespb.ru>
+* ArtLineStudio LTD <http://artline-erp.ru>
 
 Contributors
 ~~~~~~~~~~~~
