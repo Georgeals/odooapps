@@ -14,7 +14,7 @@
     # 'description': """ """,
     'author': "ArtLine",
     'company': 'ArtLineStudio LTD',
-    'website': "https://artline-erp.ru/",
+    'website': "https://artline-erp.ru/modul-zapolnenie-rekvizitov-inn",
     'category': 'Uncategorized',
     'version': '10.0.1.0',
     'depends': ['base', 'l10n_ru_doc'],
