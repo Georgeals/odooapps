@@ -24,6 +24,7 @@ class Partner(models.Model):
     _inherit = "res.partner"
 
     okpo = fields.Char("OKPO", size=14)
+    kpp = fields.Char("KPP", size=9)
 
     # Add a new column to the res.partner model, by default partners are not
     # instructors
