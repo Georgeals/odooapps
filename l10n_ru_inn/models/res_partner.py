@@ -75,6 +75,9 @@ class Partner(models.Model):
             addr_d = json.loads(response.text)["suggestions"][0]["data"]["address"][
                 "data"
             ]
+            rec.company_registry = json.loads(response.text)["suggestions"][0]["data"][
+                "ogrn"
+            ]
             country_iso_code = addr_d["country_iso_code"]
             rec.country_id = rec.env["res.country"].search(
                 [("code", "=", country_iso_code)]
@@ -118,13 +121,13 @@ class Partner(models.Model):
             note = dd
             note = (
                 note
-                + "\n"
+                + "<br>"
                 + date.fromtimestamp(state["actuality_date"] / 1000).isoformat()
                 + " — дата актуальности сведений"
             )
             note = (
                 note
-                + "\n"
+                + "<br>"
                 + date.fromtimestamp(state["registration_date"] / 1000).isoformat()
                 + " — дата регистрации"
             )
@@ -140,14 +143,14 @@ class Partner(models.Model):
                 ).isoformat()
             else:
                 liquidation_date = ""
-            note = note + "\n" + (str(status) + " — статус организации")
+            note = note + "<br>" + (str(status) + " — статус организации")
             if state["status"] == "LIQUIDATED":
-                note = note + "\n" + (str(liquidation_date) + " — дата ликвидации")
-            note = (note + "\n" + "адрес из ЕГРЮЛ - ") + egrul
+                note = note + "<br>" + (str(liquidation_date) + " — дата ликвидации")
+            note = (note + "<br>" + "адрес из ЕГРЮЛ - ") + egrul
             if rec.comment is False:
                 rec.comment = note
             elif rec.comment.find(dd) < 0:
-                rec.comment = rec.comment + "\n" + note
+                rec.comment = rec.comment + "<br>" + note
             pid = rec.id
             try:
                 name = json.loads(response.text)["suggestions"][0]["data"][
@@ -161,11 +164,11 @@ class Partner(models.Model):
                 ]
 
                 if dis is None:
-                    comment = dd + "\nДисквалификация - отсутсвует\n" + dd
+                    comment = dd + "<br>Дисквалификация - отсутсвует<br>" + dd
                 elif isinstance(dis, int):
                     comment = (
                         dd
-                        + "\n"
+                        + "<br>"
                         + "Дисквалификация - "
                         + date.fromtimestamp(
                             json.loads(response.text)["suggestions"][0]["data"][
@@ -173,20 +176,20 @@ class Partner(models.Model):
                             ]["disqualified"]
                             / 1000
                         ).isoformat()
-                        + "\n"
+                        + "<br>"
                         + dd
                     )
                 else:
                     comment = (
                         dd
-                        + "\n"
+                        + "<br>"
                         + "Дисквалификация - "
                         + str(
                             json.loads(response.text)["suggestions"][0]["data"][
                                 "management"
                             ]["disqualified"]
                         )
-                        + "\n"
+                        + "<br>"
                         + dd
                     )
 

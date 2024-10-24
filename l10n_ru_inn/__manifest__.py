@@ -16,7 +16,7 @@
     "company": "ArtLineStudio LTD",
     "website": "https://artline-erp.ru/",
     "category": "Uncategorized",
-    "version": "17.0.1.0",
+    "version": "17.0.1.1",
     "depends": [
         "base",
         "account",

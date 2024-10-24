@@ -7,17 +7,18 @@
         <field name="model">res.partner</field>
         <field name="inherit_id" ref="base.view_partner_form"/>
         <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button class="oe_stat_button"
+                         type="object"
+                         icon="fa-pencil"
+                         name="button_input_inn"
+                         string="Input by INN"
+                         invisible="is_company == False"
+                />
+            </div>
             <xpath expr="/form/sheet/group[1]/group[2]" position="inside">
                 <field name="kpp" invisible="is_company == False"/>
                 <field name="okpo" invisible="is_company == False"/>
-                <div class="o_row">
-                    <button name="button_input_inn"
-                        string="Input by INN"
-                        type="object"
-                        icon="fa-pencil"
-                        invisible="is_company == False"
-                      />
-                </div>
             </xpath>
         </field>
     </record>
