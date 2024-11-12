@@ -214,6 +214,7 @@ class Partner(models.Model):
                             "parent_id": pid,
                             "function": function,
                             "comment": comment,
+                            "company_type": "person",
                         }
                     )
             except Exception:
